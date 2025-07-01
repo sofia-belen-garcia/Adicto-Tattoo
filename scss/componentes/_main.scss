@@ -1,0 +1,28 @@
+/*INDEX*/
+
+/*INDEX ESTUDIO*/
+
+.estudio {
+    display: flex;
+    flex-direction: column;
+    margin: 30px;
+    padding: 15px;
+    align-items: center;
+    background-image: url(../img/logo-white.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+
+    div {
+        h2 {
+            text-align: center;
+            font-size: 40px;
+        }
+
+        p {
+            text-align: center;
+            font-size: 25px;
+        }
+
+    }
+}
