@@ -26,3 +26,32 @@
 
     }
 }
+
+.nosotros{
+    text-align: center;
+
+        .tarjetas{
+            display: grid;
+            justify-items: stretch;
+            justify-content: space-around;
+            align-content: center;
+            grid-template-columns: 400px 400px 400px;
+            grid-template-rows: auto;
+            gap: 5px;
+
+            .producto{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+    }
+        }
+}
+
+
+.contacto{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+}
